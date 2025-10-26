@@ -36,7 +36,8 @@ public class DemoApplicationibmMQ {
     	MQQueueManager qMgr = null;
     	MQAsyncStatus asyncStatus = null;
 		try {
-			qMgr = new MQQueueManager(QMANAGER, props);		
+			qMgr = new MQQueueManager(QMANAGER, props);	
+			System.out.println("writing message before qMgr "+qMgr);
 			int openOptions = MQConstants.MQOO_OUTPUT;
 			MQQueue queue = null;		
 			queue = qMgr.accessQueue(QUEUE, openOptions);		
