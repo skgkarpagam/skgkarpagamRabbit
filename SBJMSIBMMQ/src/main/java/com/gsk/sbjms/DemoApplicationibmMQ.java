@@ -15,21 +15,14 @@ import java.util.Hashtable;
 
 import javax.jms.ConnectionFactory;
 import javax.jms.JMSException;
-// import jakarta.jms.ConnectionFactory;
-// import org.springframework.jms.connection.
 import com.ibm.mq.*;
 import com.ibm.mq.constants.MQConstants;
 
 
-// @SpringBootApplication
+
 @Configuration
 @EnableJms
 public class DemoApplicationibmMQ {
-
-    /*public static void main(String[] args) {
-        SpringApplication.run(DemoApplicationibmMQ.class, args);
-    }*/
-
     @Bean    
     public String putMsgOnQueue(String message)  {
         // Replace with your actual JMS provider implementation
@@ -60,19 +53,7 @@ public class DemoApplicationibmMQ {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
-		return asyncStatus.toString();
-    	//mqMessage
-    	// return queue;
-
-        //cf.setHostName("GSK01");
-        //cf.setPort(1414); // Replace with your actual port
-        //cf.setChannel("SVRCON"); // Replace with your actual channel
-        // cf.setTransportType(com.ibm.mq.jms.JMSC.MQJMS_TP_DIRECT_TCPIP); // Adjust as needed
-        // cf.setTransportType(com.ibm.mq.jms.JMSC.MQJMS_TP_DIRECT_TCPIP); // Adjust as needed
-        // cf.setTransportType(WMQConstants.WMQ_CM_DIRECT_HTTP); // Adjust as needed
-        
-        // return (ConnectionFactory) new CachingConnectionFactory((jakarta.jms.ConnectionFactory) cf);
-        // return new CachingConnectionFactory(cf);
+		return asyncStatus.toString();    	
     }
     
     @Bean    
@@ -105,25 +86,6 @@ public class DemoApplicationibmMQ {
 			e.printStackTrace();
 		}
     			                 
-    	return lmmessage;
-    	// return queue;
-
-        //cf.setHostName("GSK01");
-        //cf.setPort(1414); // Replace with your actual port
-        //cf.setChannel("SVRCON"); // Replace with your actual channel
-        // cf.setTransportType(com.ibm.mq.jms.JMSC.MQJMS_TP_DIRECT_TCPIP); // Adjust as needed
-        // cf.setTransportType(com.ibm.mq.jms.JMSC.MQJMS_TP_DIRECT_TCPIP); // Adjust as needed
-        // cf.setTransportType(WMQConstants.WMQ_CM_DIRECT_HTTP); // Adjust as needed
-        
-        // return (ConnectionFactory) new CachingConnectionFactory((jakarta.jms.ConnectionFactory) cf);
-        // return new CachingConnectionFactory(cf);
-    }
-
-    /*@Bean
-    public JmsTemplate jmsTemplate(ConnectionFactory connectionFactory) {
-        // return new JmsTemplate((jakarta.jms.ConnectionFactory) connectionFactory);
-    	// return new JmsTemplate((jakarta.jms.ConnectionFactory) connectionFactory);
-    	// return (JmsTemplate) connectionFactory;
-    	return new JmsTemplate(connectionFactory);
-    }*/
+    	return lmmessage;    	
+    }    
 }

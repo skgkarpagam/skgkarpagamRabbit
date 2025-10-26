@@ -16,7 +16,6 @@ import com.ibm.mq.constants.MQConstants;
 public class ControlIbmMQ {
 	@Autowired
 	public DemoApplicationibmMQ lDemoApplicationibmMQ;	
-	
 	String lputmsg = lDemoApplicationibmMQ.putMsgOnQueue("<hello>world</hello>");	
 	String lgetmsg = lDemoApplicationibmMQ.getMsgOnQueue();
 }
