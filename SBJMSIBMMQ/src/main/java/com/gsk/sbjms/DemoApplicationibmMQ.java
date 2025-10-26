@@ -71,6 +71,7 @@ public class DemoApplicationibmMQ {
     	String lmmessage = "";
     	try {
     	qMgr = new MQQueueManager(QMANAGER, props);
+    	System.out.println("reading message qMgr "+qMgr);
     	int openOptions = MQConstants.MQOO_INPUT_SHARED;
     	MQQueue queue = qMgr.accessQueue(QUEUE, openOptions);
     	MQGetMessageOptions gmo = new MQGetMessageOptions();
