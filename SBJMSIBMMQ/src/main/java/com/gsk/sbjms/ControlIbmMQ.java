@@ -15,12 +15,9 @@ import com.ibm.mq.constants.MQConstants;
 @Configuration
 public class ControlIbmMQ {
 	@Autowired
-	public DemoApplicationibmMQ lDemoApplicationibmMQ;
+	public DemoApplicationibmMQ lDemoApplicationibmMQ;	
 	
-	
-	String lputmsg = lDemoApplicationibmMQ.putMsgOnQueue("<hello>world</hello>");
-	// System.out.println("reading message asyncStatus "+lputmsg);
+	String lputmsg = lDemoApplicationibmMQ.putMsgOnQueue("<hello>world</hello>");	
 	String lgetmsg = lDemoApplicationibmMQ.getMsgOnQueue();
-	
-
 }
+
